@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Master autonomous AI agents. Build, scale, and orchestrate production-grade multi-agent workflows using LangChain, CrewAI, and AutoGen. Start your AI engineering journey today.">
+    <meta name="keywords"
+        content="AI course, Agentic AI, AI Engineering, Multi-agent systems, LangChain, CrewAI, AutoGen, LLM programming">
+    <meta name="author" content="Antigravity Academy">
+    <title>Mastering Agentic AI: From Prompting to Production | Advanced AI Engineering Course</title>
+
+    <!-- Google Fonts: Outfit and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                <span class="logo-text">Agentic<span class="gradient-text">Core</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#curriculum" class="nav-link">Curriculum</a>
+                <a href="#about" class="nav-link">Instructor</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+            <div class="nav-cta">
+                <button id="nav-enroll-btn" class="btn btn-secondary nav-btn">Enroll Now</button>
+            </div>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="promo-badge"><i class="fa-solid fa-sparkles"></i> Rated 4.9/5 by 12,000+
+                            Engineers</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Mastering <span class="gradient-text">Agentic AI</span>:<br>
+                        From Prompting to Production
+                    </h1>
+                    <p class="hero-description">
+                        Learn how to build, deploy, and scale autonomous multi-agent systems. Break free from basic
+                        prompts and construct production-ready AI workflows that execute real-world tasks.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <button id="hero-enroll-btn" class="btn btn-primary btn-lg">
+                            Enroll Now <i class="fa-solid fa-arrow-right icon-right"></i>
+                        </button>
+                        <button id="hero-preview-btn" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-play icon-left"></i> Watch Preview
+                        </button>
+                    </div>
+
+                    <div class="hero-social-proof">
+                        <div class="avatar-group">
+                            <span class="proof-avatar"
+                                style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80')"></span>
+                            <span class="proof-avatar"
+                                style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80')"></span>
+                            <span class="proof-avatar"
+                                style="background-image: url('https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=100&h=100&q=80')"></span>
+                            <span class="proof-avatar font-avatar">+12k</span>
+                        </div>
+                        <p class="social-proof-text">Join senior engineers from OpenAI, Google, and Stripe.</p>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <div class="media-container glass-card">
+                        <div class="media-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <span class="window-title">agent_workspace.py</span>
+                        </div>
+                        <div class="media-body">
+                            <img src="assets/hero-illustration.png" alt="Futuristic Agentic AI Network Diagram"
+                                class="hero-img">
+                            <button id="video-play-overlay-btn" class="play-overlay-btn"
+                                aria-label="Play video preview">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <div class="stats-grid glass-card">
+                    <div class="stat-item">
+                        <h3 class="stat-number">15+</h3>
+                        <p class="stat-label">Hours of HD Video</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">24</h3>
+                        <p class="stat-label">Hands-on Labs</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">100%</h3>
+                        <p class="stat-label">Project-Based</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">1-on-1</h3>
+                        <p class="stat-label">Mentor Reviews</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum Section (Accordion) -->
+        <section id="curriculum" class="curriculum-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Course Syllabus</span>
+                    <h2 class="section-title">An Industry-Grade Curriculum</h2>
+                    <p class="section-subtitle">Go step-by-step from LLM foundations to autonomous agent architecture
+                        and orchestrating multi-agent squads.</p>
+                </div>
+
+                <div class="curriculum-accordion-container">
+
+                    <!-- Accordion Item 1 -->
+                    <div class="accordion-item active">
+                        <button class="accordion-header" aria-expanded="true" aria-controls="panel-1"
+                            id="accordion-btn-1">
+                            <span class="accordion-number">01</span>
+                            <span class="accordion-title-text">Foundations of Agentic Systems</span>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </button>
+                        <div id="panel-1" class="accordion-content" role="region" aria-labelledby="accordion-btn-1">
+                            <div class="accordion-inner">
+                                <p class="accordion-desc">Understand how simple chat completions evolve into autonomous
+                                    workflows. We cover reasoning patterns, system instructions, and deterministic
+                                    control loops.</p>
+                                <ul class="lesson-list">
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Understanding ReAct (Reasoning & Acting)
+                                            Frameworks</span>
+                                        <span class="lesson-duration">24:12</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-file-code"></i></span>
+                                        <span class="lesson-title">Lab: Building an Autonomous Loop from Scratch</span>
+                                        <span class="lesson-duration">Coding Lab</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-lightbulb"></i></span>
+                                        <span class="lesson-title">Prompt Engineering Optimization for System
+                                            Instructions</span>
+                                        <span class="lesson-duration">15:45</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 2 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="panel-2"
+                            id="accordion-btn-2">
+                            <span class="accordion-number">02</span>
+                            <span class="accordion-title-text">Tool Calling & Memory Integration</span>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </button>
+                        <div id="panel-2" class="accordion-content" role="region" aria-labelledby="accordion-btn-2">
+                            <div class="accordion-inner">
+                                <p class="accordion-desc">Equip your agents with tools to interact with the web,
+                                    databases, and third-party APIs. Learn stateful conversations and cognitive
+                                    architecture mapping.</p>
+                                <ul class="lesson-list">
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Function Calling Mechanics & Schema Layouts</span>
+                                        <span class="lesson-duration">32:40</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-file-code"></i></span>
+                                        <span class="lesson-title">Lab: Persistent Vector DB Memory using Pinecone &
+                                            LangGraph</span>
+                                        <span class="lesson-duration">Coding Lab</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-check"></i></span>
+                                        <span class="lesson-title">Quiz: State Management and Graph Cycles</span>
+                                        <span class="lesson-duration">10 min</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 3 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="panel-3"
+                            id="accordion-btn-3">
+                            <span class="accordion-number">03</span>
+                            <span class="accordion-title-text">Orchestrating Multi-Agent Squads</span>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </button>
+                        <div id="panel-3" class="accordion-content" role="region" aria-labelledby="accordion-btn-3">
+                            <div class="accordion-inner">
+                                <p class="accordion-desc">Scale your workflows. Move from single-agent agents to
+                                    hierarchical team dynamics, task allocation, message routing, and peer review
+                                    strategies.</p>
+                                <ul class="lesson-list">
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Comparing CrewAI, AutoGen, and LangGraph</span>
+                                        <span class="lesson-duration">42:15</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-file-code"></i></span>
+                                        <span class="lesson-title">Lab: Constructing a Content Research & Editing
+                                            Squad</span>
+                                        <span class="lesson-duration">Coding Lab</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Mitigating Hallucinations in Peer-Review
+                                            Workflows</span>
+                                        <span class="lesson-duration">18:30</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Item 4 -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" aria-expanded="false" aria-controls="panel-4"
+                            id="accordion-btn-4">
+                            <span class="accordion-number">04</span>
+                            <span class="accordion-title-text">Production Scale, Monitoring & Security</span>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </button>
+                        <div id="panel-4" class="accordion-content" role="region" aria-labelledby="accordion-btn-4">
+                            <div class="accordion-inner">
+                                <p class="accordion-desc">Transition code from local sandboxes to high-volume
+                                    production. Track evaluation, manage token consumption, protect against prompt
+                                    injections, and handle edge cases.</p>
+                                <ul class="lesson-list">
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Evaluation frameworks: Ragas, LangSmith, and
+                                            DeepEval</span>
+                                        <span class="lesson-duration">29:50</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-file-code"></i></span>
+                                        <span class="lesson-title">Lab: Securing APIs and Preventing Indirect Prompt
+                                            Injection</span>
+                                        <span class="lesson-duration">Coding Lab</span>
+                                    </li>
+                                    <li class="lesson-item">
+                                        <span class="lesson-icon"><i class="fa-regular fa-circle-play"></i></span>
+                                        <span class="lesson-title">Rate Limiting, Retries, and Token Optimization</span>
+                                        <span class="lesson-duration">22:05</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Instructor Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-grid glass-card">
+                    <div class="about-image-wrapper">
+                        <img src="assets/instructor-avatar.png" alt="Instructor Alex Mercer" class="about-image">
+                        <div class="instructor-tag">Instructor</div>
+                    </div>
+                    <div class="about-content">
+                        <span class="section-tagline">Learn from the Expert</span>
+                        <h2 class="section-title">Meet Alex Mercer</h2>
+                        <p class="about-intro">Former Lead AI Architect at Google Brain & Core Contributor to agent
+                            orchestration frameworks.</p>
+                        <p class="about-bio">
+                            Alex has spent the last decade building machine learning models and scalable backend
+                            architectures. He has designed conversational pipelines serving millions of active users and
+                            specializes in developing resilient multi-agent orchestration systems.
+                        </p>
+                        <div class="about-achievements">
+                            <div class="achievement">
+                                <span class="achievement-icon"><i class="fa-solid fa-code-branch"></i></span>
+                                <span class="achievement-text">Creator of AgentPy (12k+ Stars)</span>
+                            </div>
+                            <div class="achievement">
+                                <span class="achievement-icon"><i class="fa-solid fa-microphone"></i></span>
+                                <span class="achievement-text">Keynote Speaker at NeurIPS & CVPR</span>
+                            </div>
+                        </div>
+                        <div class="about-socials">
+                            <a href="#" class="social-btn" aria-label="Github Profile"><i
+                                    class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn" aria-label="LinkedIn Profile"><i
+                                    class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn" aria-label="Twitter Profile"><i
+                                    class="fa-brands fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Pricing Plans</span>
+                    <h2 class="section-title">Invest in Your Career</h2>
+                    <p class="section-subtitle">Select the package that fits your ambition. Switch billing options to
+                        save 20% on yearly plans.</p>
+
+                    <!-- Billing Toggle Switch -->
+                    <div class="pricing-toggle-container">
+                        <span id="label-monthly" class="toggle-label active">Monthly</span>
+                        <button id="pricing-toggle" class="pricing-toggle" role="switch" aria-checked="false"
+                            aria-label="Toggle annual billing">
+                            <span class="toggle-circle"></span>
+                        </button>
+                        <span id="label-yearly" class="toggle-label">
+                            Yearly
+                            <span class="discount-badge">Save 20%</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="pricing-grid">
+                    <!-- Pricing Card 1: Essential -->
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-header">
+                            <h3 class="tier-name">Essential</h3>
+                            <p class="tier-desc">Perfect to get started with basic agent structures.</p>
+                            <div class="price-container">
+                                <span class="currency">$</span>
+                                <span id="price-essential" class="price-amount" data-monthly="29"
+                                    data-yearly="23">29</span>
+                                <span class="billing-period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="features-list">
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Full access to
+                                    Modules 1 & 2</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> 8 hands-on coding
+                                    labs</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Discord community
+                                    access</li>
+                                <li class="disabled"><span class="feat-icon"><i class="fa-solid fa-xmark"></i></span>
+                                    Live Q&A and code reviews</li>
+                                <li class="disabled"><span class="feat-icon"><i class="fa-solid fa-xmark"></i></span>
+                                    Verified Certificate</li>
+                                <li class="disabled"><span class="feat-icon"><i class="fa-solid fa-xmark"></i></span>
+                                    1-on-1 Mentorship</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-action">
+                            <button class="btn btn-outline btn-block select-plan-btn" data-tier="Essential">Get
+                                Started</button>
+                        </div>
+                    </div>
+
+                    <!-- Pricing Card 2: Pro -->
+                    <div class="pricing-card glass-card featured">
+                        <div class="featured-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3 class="tier-name">Pro</h3>
+                            <p class="tier-desc">Best for engineers serious about building complex systems.</p>
+                            <div class="price-container">
+                                <span class="currency">$</span>
+                                <span id="price-pro" class="price-amount" data-monthly="79" data-yearly="63">79</span>
+                                <span class="billing-period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="features-list">
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Access to all 4
+                                    syllabus modules</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> All 24 coding labs
+                                    & quizzes</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Exclusive Pro Slack
+                                    channel</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Weekly live reviews
+                                    with Alex</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Verified
+                                    Certificate of Completion</li>
+                                <li class="disabled"><span class="feat-icon"><i class="fa-solid fa-xmark"></i></span>
+                                    1-on-1 Mentorship</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-action">
+                            <button class="btn btn-primary btn-block select-plan-btn" data-tier="Pro">Enroll in
+                                Pro</button>
+                        </div>
+                    </div>
+
+                    <!-- Pricing Card 3: Elite -->
+                    <div class="pricing-card glass-card">
+                        <div class="pricing-header">
+                            <h3 class="tier-name">Elite</h3>
+                            <p class="tier-desc">Designed for executives and elite developers.</p>
+                            <div class="price-container">
+                                <span class="currency">$</span>
+                                <span id="price-elite" class="price-amount" data-monthly="199"
+                                    data-yearly="159">199</span>
+                                <span class="billing-period">/month</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="features-list">
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Everything included
+                                    in the Pro tier</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> 4 hours of 1-on-1
+                                    calls with Alex</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Resume review and
+                                    job referrals</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Tailored
+                                    architectural consultation</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Enterprise team
+                                    access licenses</li>
+                                <li><span class="feat-icon"><i class="fa-solid fa-check"></i></span> Lifetime course
+                                    update access</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-action">
+                            <button class="btn btn-outline btn-block select-plan-btn" data-tier="Elite">Get Elite
+                                Access</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tagline">Got Questions?</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Everything you need to know about the course, eligibility, and support.
+                    </p>
+                </div>
+
+                <div class="faq-grid">
+                    <div class="faq-card glass-card">
+                        <h4 class="faq-question">What are the course prerequisites?</h4>
+                        <p class="faq-answer">Basic familiarity with Python syntax and foundational machine learning
+                            concepts is recommended. We start with basics of API connections before diving into complex
+                            structures.</p>
+                    </div>
+                    <div class="faq-card glass-card">
+                        <h4 class="faq-question">Do I get lifetime access?</h4>
+                        <p class="faq-answer">Yes! Once you enroll in a plan, you maintain access to the respective
+                            modules and labs for as long as your subscription is active, or indefinitely if you choose
+                            the yearly option.</p>
+                    </div>
+                    <div class="faq-card glass-card">
+                        <h4 class="faq-question">Can I get my company to pay?</h4>
+                        <p class="faq-answer">Absolutely. We provide formal receipts and expense-friendly invoices
+                            immediately after checkout, which most tech organizations cover under their learning budget.
+                        </p>
+                    </div>
+                    <div class="faq-card glass-card">
+                        <h4 class="faq-question">Is there a money-back guarantee?</h4>
+                        <p class="faq-answer">Yes, we offer a 14-day refund period with no questions asked if you've
+                            completed less than 20% of the content. Simply contact our support desk.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-brain"></i></span>
+                        <span class="logo-text">Agentic<span class="gradient-text">Core</span></span>
+                    </a>
+                    <p class="footer-tagline">Building the next generation of cognitive computing systems.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5 class="footer-title">Navigation</h5>
+                    <a href="#curriculum">Syllabus</a>
+                    <a href="#about">Instructor</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-links-group">
+                    <h5 class="footer-title">Legal</h5>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Refund Policy</a>
+                    <a href="#">Contact Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AgenticCore Academy. Created for advanced engineering education. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Preview Modal -->
+    <div id="video-modal" class="modal modal-video" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop" id="video-modal-backdrop"></div>
+        <div class="modal-container">
+            <button id="close-video-modal-btn" class="modal-close-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="video-wrapper">
+                <!-- Styled simulated high-end course player instead of boring empty iframe -->
+                <div class="simulated-player">
+                    <div class="player-visual-bg" style="background-image: url('assets/hero-illustration.png')"></div>
+                    <div class="player-controls-overlay">
+                        <div class="player-top-bar">
+                            <span class="video-badge"><i class="fa-solid fa-sparkles"></i> Course Preview</span>
+                            <span class="video-title">Module 1.1: The Emergence of Autonomous Agents</span>
+                        </div>
+                        <div class="player-center-play">
+                            <button id="simulated-video-play-btn" class="player-play-btn" aria-label="Play video">
+                                <i class="fa-solid fa-play"></i>
+                            </button>
+                        </div>
+                        <div class="player-bottom-bar">
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" id="video-progress"></div>
+                            </div>
+                            <div class="player-controls-row">
+                                <div class="left-controls">
+                                    <button class="player-ctrl-btn" id="player-play-pause-btn"><i
+                                            class="fa-solid fa-play"></i></button>
+                                    <span class="video-time" id="player-time">0:00 / 2:30</span>
+                                </div>
+                                <div class="right-controls">
+                                    <button class="player-ctrl-btn"><i class="fa-solid fa-volume-high"></i></button>
+                                    <button class="player-ctrl-btn"><i class="fa-solid fa-expand"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enrollment / Checkout Modal -->
+    <div id="enroll-modal" class="modal modal-form" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop" id="enroll-modal-backdrop"></div>
+        <div class="modal-container glass-card">
+            <button id="close-enroll-modal-btn" class="modal-close-btn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-header">
+                <h3 class="modal-title">Secure Checkout</h3>
+                <p class="modal-subtitle">Join <span id="selected-tier-name" class="highlight-text">Pro</span> Tier.
+                    Complete information below.</p>
+            </div>
+
+            <form id="checkout-form" class="checkout-form">
+                <!-- Coupon Info Banner (Dynamic) -->
+                <div id="coupon-banner" class="coupon-banner">
+                    <span class="coupon-icon"><i class="fa-solid fa-gift"></i></span>
+                    <span class="coupon-text">Yearly plan discount active! (20% Off)</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon"><i class="fa-regular fa-user"></i></span>
+                        <input type="text" id="fullname" name="fullname" placeholder="John Doe" required>
+                    </div>
+                    <span class="error-msg" id="err-fullname">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Work Email Address</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon"><i class="fa-regular fa-envelope"></i></span>
+                        <input type="email" id="email" name="email" placeholder="john@company.com" required>
+                    </div>
+                    <span class="error-msg" id="err-email">Please enter a valid email address</span>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group col-8">
+                        <label for="cardnumber">Credit Card Number</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-regular fa-credit-card"></i></span>
+                            <input type="text" id="cardnumber" name="cardnumber" placeholder="4111 2222 3333 4444"
+                                maxlength="19" required>
+                        </div>
+                        <span class="error-msg" id="err-cardnumber">Please enter a valid card number</span>
+                    </div>
+                    <div class="form-group col-4">
+                        <label for="cardexpiry">Expiry</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="cardexpiry" name="cardexpiry" placeholder="MM/YY" maxlength="5"
+                                required>
+                        </div>
+                        <span class="error-msg" id="err-cardexpiry">Invalid date</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="cardcvc">CVC Code</label>
+                    <div class="input-wrapper">
+                        <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+                        <input type="text" id="cardcvc" name="cardcvc" placeholder="321" maxlength="4" required>
+                    </div>
+                    <span class="error-msg" id="err-cardcvc">Invalid CVC</span>
+                </div>
+
+                <div class="checkout-summary">
+                    <div class="summary-row">
+                        <span>Course Fee (<span id="summary-tier-name">Pro</span>)</span>
+                        <span id="summary-original-price">$79.00</span>
+                    </div>
+                    <div class="summary-row discount" id="summary-discount-row" style="display: none;">
+                        <span>Annual Savings (20%)</span>
+                        <span id="summary-discount-amount">-$16.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total Due</span>
+                        <span id="summary-total-price" class="gradient-text">$79.00</span>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-checkout-btn" class="btn btn-primary btn-block">
+                    <span class="btn-text">Complete Secure Checkout</span>
+                    <span class="btn-spinner" style="display: none;"><i class="fa-solid fa-circle-notch fa-spin"></i>
+                        Processing...</span>
+                </button>
+
+                <p class="form-footer-note"><i class="fa-solid fa-shield-halved"></i> 256-bit encrypted checkout. Cancel
+                    subscription anytime.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
